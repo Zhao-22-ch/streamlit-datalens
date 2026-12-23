@@ -1,0 +1,8 @@
+# 实验 4 依赖清单（Streamlit Community Cloud 会按此文件自动安装）
+# 用范围而不是死锁版本，避免云端 Python 版本变化时装不上。
+
+streamlit>=1.36,<2.0
+pandas>=2.0,<4.0
+numpy>=1.24
+plotly>=5.18,<8.0
+openpyxl>=3.1
